@@ -70,7 +70,7 @@ Contributing PRs & fixes
 
 <img src="https://img.shields.io/badge/⚡_PULSEOPS-111111?style=for-the-badge" alt="PulseOps" />
 
-Autonomous SRE & self-healing microservices platform with failure detection, incident diagnosis, and controlled remediation.
+Self-hostable Spring Boot observability & incident-diagnosis platform with a Maven Central starter
 
 <sub>Java · Spring Boot · Spring Cloud · Spring AI · Resilience4j · Prometheus · Grafana · Zipkin · Docker · GitHub Actions · Trivy</sub>
 
@@ -140,7 +140,7 @@ Modular developer tooling (`v0.1`) focused on containerized workflows and clean 
 | Domain | Technologies |
 |:--|:--|
 | **Languages** | Java, SQL, JavaScript, TypeScript |
-| **Backend** | Spring Core, Spring Boot, Spring Web, Spring Security, JWT, OAuth2, Servlets, JSP, Jersey |
+| **Backend** | Spring Core, Spring Boot, Spring Web, Spring Security, JWT, OAuth2|
 | **Microservices** | Spring Cloud, Eureka, API Gateway, LoadBalancer, Resilience4j |
 | **Data & Messaging** | PostgreSQL, MySQL, Redis, Apache Kafka, Spring Data JPA, Hibernate, JDBC |
 | **AI & Observability** | Spring AI, Prometheus, Grafana, Zipkin, Spring Boot Actuator |
