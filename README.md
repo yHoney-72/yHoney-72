@@ -11,8 +11,7 @@ B.Tech CSE · AKGEC, Ghaziabad · 2024–2028 · CGPA **7.96** (`78.84%`)
 
 <a href="https://www.linkedin.com/in/yhoney/"><img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
 <a href="mailto:honey4444hc@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
-<a href="./resume.pdf"><img src="https://img.shields.io/badge/Resume-111111?style=for-the-badge&logo=readthedocs&logoColor=38BDF8" alt="Resume" /></a>
-
+<a href="./Resume.pdf"><img src="https://img.shields.io/badge/Resume-111111?style=for-the-badge&logo=readthedocs&logoColor=38BDF8" alt="Resume" /></a>
 </div>
 
 ---
