@@ -1,8 +1,5 @@
 <div align="center">
-
-# Honey Chauhan
-
-<img src="./line.svg" width="520" alt="" />
+<img src="./line.svg" width="600" alt="Honey Chauhan" />
 
 ### Backend-First Full-Stack · Open Source
 
