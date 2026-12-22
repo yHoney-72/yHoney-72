@@ -1,5 +1,5 @@
 <div align="center">
-<img src="./line.svg" width="600" alt="Honey Chauhan" />
+<img src="./line.svg?v=2" width="600" alt="Honey Chauhan" />
 
 ### Backend-First Full-Stack · Open Source
 
