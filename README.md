@@ -1,61 +1,63 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=blur&height=280&color=gradient&text=Honey%20Chauhan&fontColor=ffffff&textBg=false&fontSize=55&animation=fadeIn" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1800&color=2563EB&center=true&vCenter=true&width=900&lines=Backend+Engineer+%7C+Java+%26+Spring+Boot;Passionate+about+Scalable+System+Design;Always+Learning+%7C+Always+Building)](https://git.io/typing-svg)
+# Honey Chauhan
 
-<p>
-<h3> 📬<u> Connect with me</u> </h3>
-  <a href="https://www.linkedin.com/in/yhoney/">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=LinkedIn&logoColor=white" />
-  </a>
-  <a href="mailto:honey4444hc@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+<img src="./line.svg" width="520" alt="" />
 
-## 🚀 About Me
+### Backend-First Full-Stack · Open Source
 
-Backend Engineer passionate about building scalable, reliable, and production-ready systems. I enjoy solving backend challenges, designing clean architectures, and continuously learning how large-scale applications work behind the scenes.
+**Java & Spring Boot · Distributed Systems · Observability**
 
-*Don't just write code — engineer systems that scale.*
+B.Tech CSE · AKGEC, Ghaziabad · 2024–2028 · CGPA **7.96** (`78.84%`)
 
-<br>
+<br/>
 
-## 💻 Tech Stack & Competencies
+<a href="https://www.linkedin.com/in/yhoney/"><img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+<a href="mailto:honey4444hc@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+<a href="./resume.pdf"><img src="https://img.shields.io/badge/Resume-111111?style=for-the-badge&logo=readthedocs&logoColor=38BDF8" alt="Resume" /></a>
 
-<table>
+</div>
+
+---
+
+## About
+
+I'm a backend-first developer focused on building **reliable, scalable, and observable backend systems** with Java and Spring Boot.
+
+I enjoy working on distributed systems, API design, testing, and developer tooling while contributing to open-source projects like **OpenTelemetry** and **Apicurio Registry**, and expanding into **React & TypeScript**.
+
+I believe good software isn't just about making things work — it's about understanding how systems behave when things go wrong.
+
+---
+
+## Highlights
+
+<table width="100%">
 <tr>
-<td width="50%" valign="top">
+<td width="30%" align="center" valign="middle">
 
-### ☕ Backend & Frameworks
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+**Maven Central**
 
-### 🔗 ORM & Persistence
-![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white)
-![JDBC](https://img.shields.io/badge/JDBC-005F87?style=for-the-badge&logo=oracle&logoColor=white)
+`pulseops-spring-boot-starter`  
+Apache 2.0 · Published
+
+<a href="https://central.sonatype.com/artifact/io.github.yhoney-72/pulseops-spring-boot-starter"><img src="https://img.shields.io/maven-central/v/io.github.yhoney-72/pulseops-spring-boot-starter?style=for-the-badge&label=v&color=2b3137&labelColor=111111&logo=apachemaven&logoColor=C71A36" alt="Maven Central" /></a>
 
 </td>
-<td width="50%" valign="top">
+<td width="30%" align="center" valign="middle">
 
-### 🗄️ Databases & Messaging
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache_Kafka-000000?style=for-the-badge&logo=apachekafka&logoColor=white)
+**Open Source**
 
-### 🛠️ DevOps & Tools
-![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Maven](https://img.shields.io/badge/Apache_Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)
-![Resilience4j](https://img.shields.io/badge/Resilience4j-009688?style=for-the-badge&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+Contributing PRs & fixes
+
+<br/>
+
+<a href="https://github.com/open-telemetry/opentelemetry-java-instrumentation" title="OpenTelemetry Java Instrumentation"><img src="https://github.com/open-telemetry.png?size=48" width="38" alt="OpenTelemetry" /></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/Apicurio/apicurio-registry" title="Apicurio Registry"><img src="https://github.com/Apicurio.png?size=48" width="38" alt="Apicurio Registry" /></a>
+
+</td>
+<td width="40%" align="center" valign="middle">
+
+<img width="100%" src="https://leetcard.jacoblin.cool/yHoney?theme=dark&font=JetBrains%20Mono" alt="LeetCode Stats" />
 
 </td>
 </tr>
@@ -63,39 +65,63 @@ Backend Engineer passionate about building scalable, reliable, and production-re
 
 ---
 
-## 🎯 Featured Projects
+## Projects
 
-<table>
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
 
-### 🛒 **FlashCart ELITE**
-<sub><b>Production-Grade Quick Commerce Backend</b></sub>
+<img src="https://img.shields.io/badge/⚡_PULSEOPS-111111?style=for-the-badge" alt="PulseOps" />
 
-10-minute delivery backend built with a production-first mindset — modular monolith architecture, event-driven design, and resilient APIs.
+Autonomous SRE & self-healing microservices platform with failure detection, incident diagnosis, and controlled remediation.
 
-**Tech:**  
-`Spring Boot` `PostgreSQL` `Redis` `Kafka` `Resilience4j` `Docker` `JWT`
+<sub>Java · Spring Boot · Spring Cloud · Spring AI · Resilience4j · Prometheus · Grafana · Zipkin · Docker · GitHub Actions · Trivy</sub>
 
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/yHoney-72/flashcart-backend)
+<br/><br/>
 
----
+<a href="https://github.com/yHoney-72/PulseOps"><img src="https://img.shields.io/badge/Repository-111111?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a>
+<a href="https://central.sonatype.com/artifact/io.github.yhoney-72/pulseops-spring-boot-starter"><img src="https://img.shields.io/maven-central/v/io.github.yhoney-72/pulseops-spring-boot-starter?style=for-the-badge&label=Maven%20Central&color=2b3137&labelColor=111111&logo=apachemaven&logoColor=C71A36" alt="Maven Central" /></a>
 
 </td>
 <td width="50%" valign="top">
 
-### 🛡️ **SentinelX**
-<sub><b>Backend Moderation & Rate Limiting Platform</b></sub>
+<img src="https://img.shields.io/badge/🔔_NOTIFYHUB-111111?style=for-the-badge" alt="NotifyHub" />
 
-Content moderation system with Redis-based concurrency control, virality scoring engine, and scheduled moderation workflows.
+Event-driven notification microservice built around asynchronous delivery, Redis caching, and reliable REST APIs.
 
-**Tech:**  
-`Spring Boot` `PostgreSQL` `Redis` `Docker`
+<sub>Java · Spring Boot · Kafka · Redis · PostgreSQL · Spring Security · JWT</sub>
 
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/yHoney-72/SentinelX)
+<br/><br/><br/>
 
+<a href="https://github.com/yHoney-72/NotifyHub"><img src="https://img.shields.io/badge/Repository-111111?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a>
 
----
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/🔍_ALGOLENS_EXTENSION-111111?style=for-the-badge" alt="AlgoLens Extension" />
+
+Chrome extension companion for coding practice integrated with a deployed backend REST API.
+
+<sub>JavaScript · Chrome Extension · REST APIs</sub>
+
+<br/><br/>
+
+<a href="https://github.com/yHoney-72/AlgoLens-Extension-"><img src="https://img.shields.io/badge/Repository-111111?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/🐝_BEENECTOR-111111?style=for-the-badge" alt="BeeNector" /> &nbsp;<img src="https://img.shields.io/badge/🚧_IN_PROGRESS-111111?style=flat-square" alt="In Progress" />
+
+Modular developer tooling (`v0.1`) focused on containerized workflows and clean system design.
+
+<sub>Java · Docker · Systems</sub>
+
+<br/><br/>
+
+<a href="https://github.com/yHoney-72/BeeNector"><img src="https://img.shields.io/badge/Repository-111111?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a>
 
 </td>
 </tr>
@@ -103,62 +129,58 @@ Content moderation system with Redis-based concurrency control, virality scoring
 
 ---
 
-## 📊 GitHub Analytics
+## Open Source
 
-<table>
+| Repository | Focus | Pull Requests |
+|:--|:--|:--|
+| <a href="https://github.com/open-telemetry/opentelemetry-java-instrumentation"><img src="https://github.com/open-telemetry.png?size=48" width="32" alt="OpenTelemetry" /></a> | Java instrumentation & observability | <a href="https://github.com/open-telemetry/opentelemetry-java-instrumentation/pulls?q=is%3Apr+author%3AyHoney-72"><img src="https://img.shields.io/badge/VIEW_PRs-111111?style=flat-square&logo=github&logoColor=white" alt="View PRs" /></a> |
+| <a href="https://github.com/Apicurio/apicurio-registry"><img src="https://github.com/Apicurio.png?size=48" width="32" alt="Apicurio Registry" /></a> | Registry & backend ecosystem | — |
+
+---
+
+## Stack
+
+| Domain | Technologies |
+|:--|:--|
+| **Languages** | Java, SQL, JavaScript, TypeScript |
+| **Backend** | Spring Core, Spring Boot, Spring Web, Spring Security, JWT, OAuth2, Servlets, JSP, Jersey |
+| **Microservices** | Spring Cloud, Eureka, API Gateway, LoadBalancer, Resilience4j |
+| **Data & Messaging** | PostgreSQL, MySQL, Redis, Apache Kafka, Spring Data JPA, Hibernate, JDBC |
+| **AI & Observability** | Spring AI, Prometheus, Grafana, Zipkin, Spring Boot Actuator |
+| **Testing** | JUnit 5, Mockito, MockMvc, Spring Boot Test, Testcontainers |
+| **DevOps** | Docker, Docker Compose, GitHub Actions, Trivy, Maven, Gradle, Linux |
+| **Frontend** | React, TypeScript, Tailwind CSS, HTML, CSS, Axios, TanStack Query |
+| **Developer Tools** | Git, GitHub, IntelliJ IDEA, VS Code, Postman, Swagger |
+
+---
+
+## GitHub Activity
+
+<table width="100%">
 <tr>
-<td width="50%" valign="top">
-
-### 📈 Contribution Stats
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yHoney-72&theme=github_dark)
-
-![](https://github-readme-stats.vercel.app/api?username=yHoney-72&show_icons=true&theme=cobalt&hide_border=false&count_private=true&cache_seconds=1800)
-
+<td colspan="3" align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yHoney-72&theme=github_dark" alt="GitHub Profile Summary" />
 </td>
-<td width="50%" valign="top">
-
-### 🔥 Streak & Activity
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=yHoney-72&theme=cobalt&hide_border=false&cache_seconds=1800" alt="GitHub Streak" />
-</p>
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=yHoney-72&layout=compact&theme=cobalt&hide_border=false&langs_count=8&cache_seconds=1800)
-
+</tr>
+<tr>
+<td width="34%" align="center" valign="middle">
+  <img width="100%" src="https://github-readme-stats.vercel.app/api?username=yHoney-72&show_icons=true&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&icon_color=58a6ff&count_private=true&hide_rank=true" alt="GitHub Stats" />
+</td>
+<td width="34%" align="center" valign="middle">
+  <img width="100%" src="https://streak-stats.demolab.com?user=yHoney-72&background=0d1117&border=30363d&ring=58a6ff&fire=58a6ff&currStreakLabel=e6edf3&sideLabels=8b949e&currStreakNum=e6edf3&sideNums=e6edf3&dates=8b949e&hide_border=true" alt="GitHub Streak" />
+</td>
+<td width="32%" align="center" valign="middle">
+  <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yHoney-72&layout=compact&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e" alt="Most Used Languages" />
 </td>
 </tr>
 </table>
 
-<div align="center">
-
-### ⏰ Coding Activity
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=yHoney-72&theme=github_dark&utcOffset=5.5" width="65%"/>
-
-</div>
-
----
-
-## 🏆 LeetCode Stats
-
-<div align="center">
-
-![LeetCode Stats](https://leetcard.jacoblin.cool/yHoney?theme=dark&font=JetBrains%20Mono&ext=contest)
-
-</div>
-
 ---
 
 <div align="center">
 
+**Building systems. Learning deeply. Contributing consistently.**
 
-
-![Profile Views](https://komarev.com/ghpvc/?username=yHoney-72&color=2563EB&style=for-the-badge)
-
-
-
-
-
-<sub>Thanks for stopping by — feel free to explore my repos and connect! 👋</sub>
+*Open to meaningful open-source collaborations.*
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" width="100%"/>
