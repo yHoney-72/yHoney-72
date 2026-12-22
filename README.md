@@ -84,11 +84,11 @@ Self-hostable Spring Boot observability & incident-diagnosis platform with a Mav
 
 <img src="https://img.shields.io/badge/🔔_NOTIFYHUB-111111?style=for-the-badge" alt="NotifyHub" />
 
-Event-driven notification microservice built around asynchronous delivery, Redis caching, and reliable REST APIs.
+Unified notification microservice (Email/SMS) featuring the Transactional Outbox pattern, Kafka retry/DLT, Redis idempotency, Lua rate limiting, and `X-API-Key` / JWT auth.
 
-<sub>Java · Spring Boot · Kafka · Redis · PostgreSQL · Spring Security · JWT</sub>
+<sub>Java 17 · Spring Boot · Kafka · PostgreSQL · Flyway · Redis · Spring Security · Testcontainers · Prometheus · Docker</sub>
 
-<br/><br/><br/>
+<br/><br/>
 
 <a href="https://github.com/yHoney-72/NotifyHub"><img src="https://img.shields.io/badge/Repository-111111?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a>
 
